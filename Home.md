@@ -36,4 +36,6 @@ Toen het eerste blok van de leergang was afgelopen, wilden we onze ‘skills’ 
 
 En toen ontdekte Ralf het concept ‘huiswerk’ en kregen we het heel druk en werden onze kindjes ombeurten allemaal ziek en wijzelf daarna ook en toen werd het vakantie en toen hebben we besloten het heel even in de ijskast te zetten. Om het er nu weer vol enthousiasme uit te halen!
 
+< en hier moet dan de planning-tabel en dat kan natuurlijk heus in dit HTML-schermpje en ik weet ook HEUS hoe dat moet maar dat kost me even te veel tijd...>
+
 
